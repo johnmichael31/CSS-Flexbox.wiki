@@ -1,4 +1,4 @@
-# CSS Flexbox Lesson
+# CSS Flexbox 
 
 ## Introduction to Flexbox
 CSS Flexbox (Flexible Box Layout) is a layout model designed to arrange elements efficiently, even when their sizes are dynamic. It is particularly useful for building responsive web layouts.
